@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: flikzo-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        value: admin@flikzo.fr
+      - key: ADMIN_PASSWORD
+        value: admin123
+      - key: PUBLIC_URL
+        value: https://TON-LIEN-RENDER.onrender.com
